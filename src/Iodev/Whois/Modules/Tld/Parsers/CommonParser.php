@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Iodev\Whois\Modules\Tld\Parsers;
 
+use Iodev\Whois\Helpers\DomainHelper;
 use Iodev\Whois\Helpers\GroupFilter;
 use Iodev\Whois\Helpers\ParserHelper;
 use Iodev\Whois\Modules\Tld\TldInfo;
@@ -149,11 +150,26 @@ class CommonParser extends TldParser
                 ->removeDuplicates()
                 ->getAll(),
         ];
+        if ($data['domainName'] === '' && $this->getOption('domainNameFromQuery', false)) {
+            $data['domainName'] = $this->domainNameFromQuery($response);
+        }
         $info = $this->createDomainInfo($response, $data, [
             'groups' => $rootFilter->getGroups(),
             'rootFilter' => $rootFilter,
         ]);
         return $info->isValuable($this->notRegisteredStatesDict) ? $info : null;
+    }
+
+    /**
+     * Some registries (e.g. NIC Chile) omit the domain name from the response,
+     * so the queried domain is used instead when the server opts in.
+     *
+     * @param TldResponse $response
+     * @return string
+     */
+    protected function domainNameFromQuery(TldResponse $response): string
+    {
+        return DomainHelper::filterAscii(DomainHelper::toAscii(mb_strtolower((string) $response->domain)));
     }
 
     /**
