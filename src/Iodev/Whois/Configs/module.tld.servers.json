@@ -220,7 +220,7 @@
   {"zone": ".circle", "host": "whois.nic.circle"},
   {"zone": ".city", "host": "whois.nic.city"},
   {"zone": ".cityeats", "host": "whois.nic.cityeats"},
-  {"zone": ".cl", "host": "whois.nic.cl"},
+  {"zone": ".cl", "host": "whois.nic.cl", "parserType": "commonFlat", "parserOptions": {"domainNameFromQuery": true} },
   {"zone": ".claims", "host": "whois.nic.claims"},
   {"zone": ".cleaning", "host": "whois.nic.cleaning"},
   {"zone": ".click", "host": "whois.uniregistry.net"},
