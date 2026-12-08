@@ -1,0 +1,17 @@
+{
+  "domainName": "google.ad",
+  "nameServers": [
+    "ns1.google.com",
+    "ns2.google.com"
+  ],
+  "creationDate": "2006-12-06T12:00:00Z",
+  "expirationDate": "2029-12-06T12:00:00Z",
+  "updatedDate": "2026-12-07T20:20:11Z",
+  "states": [
+    "servertransferprohibited",
+    "transferperiod"
+  ],
+  "owner": "Google LLC",
+  "registrar": "Markmonitor Inc.",
+  "dnssec": "unsigned"
+}

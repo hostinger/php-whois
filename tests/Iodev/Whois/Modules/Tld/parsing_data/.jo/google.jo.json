@@ -1,0 +1,16 @@
+{
+  "domainName": "google.jo",
+  "whoisServer": "whois.nic.net.jo",
+  "nameServers": [
+    "ns1.google.com",
+    "ns2.google.com"
+  ],
+  "creationDate": "2005-07-25T21:00:00Z",
+  "updatedDate": "2005-07-26T00:00:00Z",
+  "states": [
+    "active"
+  ],
+  "owner": "Google LLC",
+  "registrar": "Ministry Of Digital Economy and Entrepreneurship",
+  "dnssec": "unsigned"
+}

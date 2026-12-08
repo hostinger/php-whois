@@ -1,0 +1,16 @@
+{
+  "domainName": "google.ge",
+  "nameServers": [
+    "ns1.google.com",
+    "ns2.google.com",
+    "ns3.google.com",
+    "ns4.google.com"
+  ],
+  "creationDate": "2006-07-28T00:00:00Z",
+  "expirationDate": "2027-07-29T00:00:00Z",
+  "states": [
+    "ok"
+  ],
+  "owner": "Google LLC",
+  "registrar": "proservice ltd"
+}

@@ -194,6 +194,10 @@ class TldParsingTest extends TestCase
             [ "free.ac", ".ac/free.txt", null ],
             [ "google.ac", ".ac/google.ac.txt", ".ac/google.ac.json" ],
 
+            // .AD
+            [ "free.ad", ".ad/free.txt", null ],
+            [ "google.ad", ".ad/google.ad.txt", ".ad/google.ad.json" ],
+
             // .AE
             [ "free.ae", ".ae/free.txt", null ],
             [ "google.ae", ".ae/google.ae.txt", ".ae/google.ae.json" ],
@@ -451,6 +455,10 @@ class TldParsingTest extends TestCase
             [ "free.gd", ".gd/free.txt", null ],
             [ "google.gd", ".gd/google.gd.txt", ".gd/google.gd.json" ],
 
+            // .GE
+            [ "free.ge", ".ge/free.txt", null ],
+            [ "google.ge", ".ge/google.ge.txt", ".ge/google.ge.json" ],
+
             // .GF
             [ "free.gf", ".gf/free.txt", null ],
             // [ "google.gf", ".gf/google.gf.txt", ".gf/google.gf.json" ],
@@ -458,6 +466,10 @@ class TldParsingTest extends TestCase
             // .GG
             [ "free.gg", ".gg/free.txt", null ],
             // [ "google.gg", ".gg/google.gg.txt", ".gg/google.gg.json" ],
+
+            // .GH
+            [ "free.com.gh", ".gh/free.txt", null ],
+            [ "google.com.gh", ".gh/google.com.gh.txt", ".gh/google.com.gh.json" ],
 
             // .GI
             [ "free.gi", ".gi/free.txt", null ],
@@ -561,6 +573,10 @@ class TldParsingTest extends TestCase
             // .JEWELRY
             [ "free.jewelry", ".jewelry/free.txt", null ],
             [ "microsoft.jewelry", ".jewelry/microsoft.jewelry.txt", ".jewelry/microsoft.jewelry.json" ],
+
+            // .JO
+            [ "free.jo", ".jo/free.txt", null ],
+            [ "google.jo", ".jo/google.jo.txt", ".jo/google.jo.json" ],
 
             // .JP
             [ "free.jp", ".jp/free.txt", null ],

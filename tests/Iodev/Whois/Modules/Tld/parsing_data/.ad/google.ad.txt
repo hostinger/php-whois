@@ -1,0 +1,71 @@
+Domain Name: google.ad
+Registry Domain ID: D1086-AD
+Registrar URL: https://www.markmonitor.com/
+Updated Date: 2026-12-07T20:20:11.461Z
+Creation Date: 2006-12-06T12:00:00.0Z
+Registry Expiry Date: 2029-12-06T12:00:00.0Z
+Registrar: Markmonitor Inc.
+Registrar Abuse Contact Email: ccops@markmonitor.com
+Registrar Abuse Contact Phone: +1.2083895740
+Domain Status: serverTransferProhibited https://icann.org/epp#serverTransferProhibited
+Domain Status: transferPeriod https://icann.org/epp#transferPeriod
+Registry Registrant ID: 
+Registrant Name: 
+Registrant Organization: Google LLC
+Registrant Street: 
+Registrant City: 
+Registrant State/Province: 
+Registrant Postal Code: 
+Registrant Country: US
+Registrant Phone: 
+Registrant Phone Ext: 
+Registrant Email: Please contact the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Registry Admin ID: 
+Admin Name: 
+Admin Organization: 
+Admin Street: 
+Admin City: 
+Admin State/Province: 
+Admin Postal Code: 
+Admin Country: 
+Admin Phone: 
+Admin Phone Ext: 
+Admin Email: Please contact the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Registry Tech ID: 
+Tech Name: 
+Tech Organization: 
+Tech Street: 
+Tech City: 
+Tech State/Province: 
+Tech Postal Code: 
+Tech Country: 
+Tech Phone: 
+Tech Phone Ext: 
+Tech Email: Please contact the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Name Server: ns1.google.com
+Name Server: ns2.google.com
+DNSSEC: unsigned
+IDN Tag:
+Registrant Ext. Name: 
+Registrant Ext. Organization: Google LLC
+Registrant Ext. Street: 
+Registrant Ext. City: 
+Registrant Ext. State/Province: 
+Registrant Ext. Postal Code: 
+Registrant Ext. Country: US
+Admin Ext. Name: 
+Admin Ext. Organization: 
+Admin Ext. Street: 
+Admin Ext. City: 
+Admin Ext. State/Province: 
+Admin Ext. Postal Code: 
+Admin Ext. Country: 
+Tech Ext. Name: 
+Tech Ext. Organization: 
+Tech Ext. Street: 
+Tech Ext. City: 
+Tech Ext. State/Province: 
+Tech Ext. Postal Code: 
+Tech Ext. Country: 
+>>> Last update of Whois database: 2026-12-08T12:06:04.465Z <<<
+
