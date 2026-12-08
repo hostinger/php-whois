@@ -1,0 +1,12 @@
+{
+  "domainName": "hec.gov.pk",
+  "nameServers": [
+    "ns1.hec.gov.pk",
+    "ns2.hec.gov.pk"
+  ],
+  "creationDate": "2002-10-13T00:00:00Z",
+  "expirationDate": "2028-10-13T00:00:00Z",
+  "states": [
+    "domain is registered"
+  ]
+}

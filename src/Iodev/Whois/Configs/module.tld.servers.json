@@ -846,6 +846,7 @@
   {"zone": ".pink", "host": "whois.afilias.net"},
   {"zone": ".pioneer", "host": "whois.nic.gmo"},
   {"zone": ".pizza", "host": "whois.nic.pizza"},
+  {"zone": ".pk", "host": "whois.pknic.net.pk"},
   {"zone": ".pl", "host": "whois.dns.pl", "parserType": "indent"},
   {"zone": ".place", "host": "whois.nic.place"},
   {"zone": ".play", "host": "whois.nic.google"},

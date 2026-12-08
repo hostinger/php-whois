@@ -1,0 +1,13 @@
+# WHOIS .PK Domains (PKNIC)
+
+    Domain: hec.gov.pk
+    Status: Domain is Registered
+    
+
+    Creation Date: 2002-10-13
+    Expiry Date: 2028-10-13
+    Name Server: ns1.hec.gov.pk
+    Name Server: ns2.hec.gov.pk
+    Name Server: 
+    Name Server: 
+

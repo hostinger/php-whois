@@ -1,0 +1,14 @@
+{
+  "domainName": "google.pk",
+  "nameServers": [
+    "ns1.google.com",
+    "ns2.google.com",
+    "ns3.google.com",
+    "ns4.google.com"
+  ],
+  "creationDate": "2005-12-01T00:00:00Z",
+  "expirationDate": "2028-12-01T00:00:00Z",
+  "states": [
+    "domain is registered"
+  ]
+}
