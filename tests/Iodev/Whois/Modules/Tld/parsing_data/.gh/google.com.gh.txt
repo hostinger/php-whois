@@ -1,0 +1,56 @@
+Domain Name: google.com.gh
+Registry Domain ID: 3764-gh
+Registry WHOIS Server: whois.nic.gh
+Updated Date: 2026-09-22T13:41:24.886Z
+Creation Date: 2007-01-08T05:00:00.0Z
+Registry Expiry Date: 2027-07-27T00:00:00.0Z
+Registrar Registration Expiration Date: 2027-07-27T00:00:00.0Z
+Registrar: Ghana Dot Com
+Domain Status: ok https://icann.org/epp#ok
+Registry Registrant ID: FuJGJ-Fziaa
+Registrant Name: THE MANAGER
+Registrant Organization: GOOGLE LLC
+Registrant Street: 1600 AMPHITHEATRE PARKWAY
+Registrant City: CA
+Registrant State/Province: UNITED STATES
+Registrant Postal Code: MOUNTAIN VIEW CA 94043 USA
+Registrant Country: US
+Registrant Phone: +1.6502530000
+Registrant Email: support@ghana.com
+Registry Admin ID: sXEJq-mNgzx
+Admin Name: THE MANAGER
+Admin Organization: GOOGLE LLC
+Admin Street: 1600 AMPHITHEATRE PARKWAY
+Admin City: CALIFORNIA
+Admin State/Province: UNITED STATES
+Admin Postal Code: MOUNTAIN VIEW CA 94043 USA
+Admin Country: US
+Admin Phone: +1.6502530000
+Admin Email: support@ghana.com
+Registry Tech ID: duoqp-2gyxt
+Tech Name: THE MANAGER
+Tech Organization: GOOGLE LLC
+Tech Street: 1600 AMPHITHEATRE PARKWAY
+Tech City: CALIFORNIA
+Tech State/Province: UNITED STATES
+Tech Postal Code: MOUNTAIN VIEW CA 94043 USA
+Tech Country: US
+Tech Phone: +1.6502530000
+Tech Email: support@ghana.com
+Registry Billing ID: v2PAb-DIwAA
+Billing Name: THE MANAGER
+Billing Organization: GOOGLE LLC
+Billing Street: 1600 AMPHITHEATRE PARKWAY
+Billing City: CALIFORNIA
+Billing State/Province: UNITED STATES
+Billing Postal Code: MOUNTAIN VIEW CA 94043 USA
+Billing Country: US
+Billing Phone: +1.6502530000
+Billing Email: support@ghana.com
+Name Server: ns1.google.com
+Name Server: ns2.google.com
+Name Server: ns3.google.com
+Name Server: ns4.google.com
+DNSSEC: unsigned
+>>> Last update of WHOIS database: 2026-12-08T10:18:51.597Z <<<
+

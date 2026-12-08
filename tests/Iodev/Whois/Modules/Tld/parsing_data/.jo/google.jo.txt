@@ -1,0 +1,33 @@
+Domain Name: google.jo
+Registrar WHOIS Server: whois.nic.net.jo
+Registrar URL: http://www.dns.jo
+Updated Date: Jul 26 2005 12:00AM
+Creation Date: 2005-07-25T21:00:00Z
+Registrar: Ministry Of Digital Economy and Entrepreneurship
+Registrar Abuse Contact: abuse@modee.gov.jo
+Registrar Abuse Contact Phone: +962.65300263
+Domain Status: Active
+Registrant Name: Google LLC, 
+Registrant Organization: Google LLC
+Description: 
+Registrant Address: 
+Registrant City: 
+Registrant Postal Code: 
+Registrant Fax: 
+Registrant Phone: 
+Registrant Mobile: 065234573
+Registrant Email: dns-admin@google.com
+Admin Name: Talal Abu-Ghazaleh Intellectual Property (AGIP)
+Admin Email: jordan@agip.com
+Admin Phone: 962.6.5100900
+Admin Mobile: 0790878817
+Tech Name: MarkMonitor Inc.
+Tech Email: ccops@markmonitor.com
+Tech Phone: 
+Tech Mobile: 1.208.3895740
+Status: Active
+Name Server: ns1.google.com
+Name Server: ns2.google.com
+DNSSEC: unsigned
+>>> Last update of WHOIS database: 2026-12-08T12:55:10Z <<<
+

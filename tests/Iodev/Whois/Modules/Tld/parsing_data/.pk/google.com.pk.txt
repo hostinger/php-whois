@@ -1,0 +1,13 @@
+# WHOIS .PK Domains (PKNIC)
+
+    Domain: google.com.pk
+    Status: Domain is Registered
+    
+
+    Creation Date: 2003-03-05
+    Expiry Date: 2027-03-05
+    Name Server: ns1.google.com
+    Name Server: ns2.google.com
+    Name Server: ns3.google.com
+    Name Server: ns4.google.com
+
