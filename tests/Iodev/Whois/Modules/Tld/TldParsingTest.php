@@ -497,7 +497,8 @@ class TldParsingTest extends TestCase
 
             // .HK
             [ "free.hk", ".hk/free.txt", null ],
-            // [ "google.com.hk", ".hk/google.com.hk.txt", ".hk/google.com.hk.json" ],
+            [ "example.hk", ".hk/example.hk.txt", ".hk/example.hk.json" ],
+            [ "google.com.hk", ".hk/google.com.hk.txt", ".hk/google.com.hk.json" ],
 
             // .HK.COM
             [ "free.hk.com", ".hk.com/free.txt", null ],

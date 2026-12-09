@@ -1,0 +1,12 @@
+{
+  "domainName": "example.hk",
+  "nameServers": [
+    "ns1.example.com",
+    "ns2.example.com"
+  ],
+  "expirationDate": "2029-10-12T00:00:00+00:00",
+  "states": [
+    "active"
+  ],
+  "registrar": "Dreamscape Networks International Pte Ltd"
+}
