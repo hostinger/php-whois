@@ -223,10 +223,6 @@ class CommonParser extends TldParser
     }
 
     /**
-     * Some registries (e.g. HKIRC) list values as bare lines under a header
-     * ("Name Servers Information:" then one host per line), which the key-value
-     * grouping would drop. Each such line becomes "<key>: <value>".
-     *
      * @param string[] $lines
      * @param array $valueListHeaders header => key to give each value
      * @return string[]
