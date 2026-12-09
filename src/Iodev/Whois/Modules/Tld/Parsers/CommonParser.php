@@ -217,9 +217,29 @@ class CommonParser extends TldParser
      */
     protected function groupsFromText($text)
     {
-        $lines = ParserHelper::splitLines($text);
+        $lines = $this->removeIgnoredLines(ParserHelper::splitLines($text));
         $lines = $this->expandValueListHeaders($lines, $this->getOption('valueListHeaders', []));
         return ParserHelper::linesToGroups($lines, $this->headerKey);
+    }
+
+    /**
+     * @param string[] $lines
+     * @return string[]
+     */
+    protected function removeIgnoredLines(array $lines): array
+    {
+        $patterns = $this->getOption('ignoredLinePatterns', []);
+        if (empty($patterns)) {
+            return $lines;
+        }
+        return array_values(array_filter($lines, function ($line) use ($patterns) {
+            foreach ($patterns as $pattern) {
+                if (preg_match($pattern, $line)) {
+                    return false;
+                }
+            }
+            return true;
+        }));
     }
 
     /**

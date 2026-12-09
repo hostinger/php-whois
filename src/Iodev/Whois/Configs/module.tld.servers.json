@@ -589,7 +589,7 @@
   {"zone": ".joburg", "host": "whois.nic.joburg"},
   {"zone": ".jot", "host": "whois.nic.jot"},
   {"zone": ".joy", "host": "whois.nic.joy"},
-  {"zone": ".jp", "host": "whois.jprs.jp", "queryFormat": "%s/e\r\n"},
+  {"zone": ".jp", "host": "whois.jprs.jp", "queryFormat": "%s/e\r\n", "parserType": "auto", "parserOptions": {"ignoredLinePatterns": ["~^\\s+For details -> https://jprs\\.jp/about/dom-rule/whois-concealment/~ui"]}},
   {"zone": ".juegos", "host": "whois.uniregistry.net"},
   {"zone": ".juniper", "host": "whois.nic.juniper"},
   {"zone": ".kaufen", "host": "whois.nic.kaufen"},
