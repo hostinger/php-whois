@@ -583,6 +583,7 @@ class TldParsingTest extends TestCase
             [ "free.jp", ".jp/free.txt", null ],
             [ "shop.jp", ".jp/shop.jp.txt", ".jp/shop.jp.json" ],
             [ "google.co.jp", ".jp/google.co.jp.txt", ".jp/google.co.jp.json" ],
+            [ "example.jp", ".jp/example.jp.txt", ".jp/example.jp.json" ],
 
             // .KG
             [ "free.kg", ".kg/free.txt", null ],

@@ -83,7 +83,7 @@ class IndentParser extends BlockParser
     protected function groupsFromText($text)
     {
         $groups = [];
-        $lines = ParserHelper::splitLines($text);
+        $lines = $this->removeIgnoredLines(ParserHelper::splitLines($text));
         if ($this->isAutofix) {
             $lines = ParserHelper::autofixTldLines($lines);
             $lines = ParserHelper::removeInnerEmpties($lines, [__CLASS__, 'biasIndent']);
