@@ -218,6 +218,55 @@ class CommonParser extends TldParser
     protected function groupsFromText($text)
     {
         $lines = ParserHelper::splitLines($text);
+        $lines = $this->expandValueListHeaders($lines, $this->getOption('valueListHeaders', []));
         return ParserHelper::linesToGroups($lines, $this->headerKey);
+    }
+
+    /**
+     * Some registries (e.g. HKIRC) list values as bare lines under a header
+     * ("Name Servers Information:" then one host per line), which the key-value
+     * grouping would drop. Each such line becomes "<key>: <value>".
+     *
+     * @param string[] $lines
+     * @param array $valueListHeaders header => key to give each value
+     * @return string[]
+     */
+    protected function expandValueListHeaders(array $lines, array $valueListHeaders): array
+    {
+        if (empty($valueListHeaders)) {
+            return $lines;
+        }
+        $headerKeys = array_change_key_case($valueListHeaders, CASE_LOWER);
+        $result = [];
+        $key = null;
+        $hasValues = false;
+        foreach ($lines as $line) {
+            $trimmed = trim($line);
+            $header = mb_strtolower(rtrim($trimmed, ': '));
+            if (substr($trimmed, -1) === ':' && isset($headerKeys[$header])) {
+                $key = $headerKeys[$header];
+                $hasValues = false;
+                continue;
+            }
+            if ($key === null) {
+                $result[] = $line;
+                continue;
+            }
+            if ($trimmed === '') {
+                if ($hasValues) {
+                    $key = null;
+                }
+                $result[] = $line;
+                continue;
+            }
+            if (strpos($trimmed, ':') !== false) {
+                $key = null;
+                $result[] = $line;
+                continue;
+            }
+            $result[] = $key . ': ' . $trimmed;
+            $hasValues = true;
+        }
+        return $result;
     }
 }

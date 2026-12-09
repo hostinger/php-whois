@@ -1,0 +1,15 @@
+{
+  "domainName": "google.com.hk",
+  "nameServers": [
+    "ns1.google.com",
+    "ns2.google.com",
+    "ns3.google.com",
+    "ns4.google.com"
+  ],
+  "expirationDate": "2018-11-20T00:00:00+00:00",
+  "states": [
+    "active"
+  ],
+  "registrar": "MARKMONITOR INC.",
+  "dnssec": "unsigned"
+}
