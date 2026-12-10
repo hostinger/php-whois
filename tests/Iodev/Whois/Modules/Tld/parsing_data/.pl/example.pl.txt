@@ -1,0 +1,25 @@
+DOMAIN NAME:                    example.pl
+registrant type:                individual
+nameservers:                    ns1.example.net. [192.0.2.10]
+                                ns2.example.net. [198.51.100.20]
+                                ns3.example.net. [203.0.113.30][2001:db8::30]
+created:                        2015.08.09 14:26:41
+last modified:                  2026.08.08 23:05:06
+renewal date:                   2027.08.09 14:26:41
+
+option:                         no
+
+dnssec:                         Unsigned
+
+REGISTRAR:
+Example Registrar Sp. z o.o.
+ul. Przykładowa 1
+00-001 Warszawa
+Polska/Poland
+Tel: +48.123456789
+https://registrar.example/
+domena@registrar.example
+
+WHOIS database responses:       https://dns.pl/en/whois
+
+WHOIS displays data with a delay not exceeding 15 minutes in relation to the .pl Registry system

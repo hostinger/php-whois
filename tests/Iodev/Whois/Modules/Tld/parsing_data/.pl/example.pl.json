@@ -1,0 +1,16 @@
+{
+  "domainName": "example.pl",
+  "whoisServer": "",
+  "nameServers": [
+    "ns1.example.net",
+    "ns2.example.net",
+    "ns3.example.net"
+  ],
+  "dnssec": "Unsigned",
+  "creationDate": "2015-08-09T14:26:41",
+  "expirationDate": "2027-08-09T14:26:41",
+  "updatedDate": "2026-08-08T23:05:06",
+  "states": [],
+  "owner": "",
+  "registrar": "Example Registrar Sp. z o.o."
+}

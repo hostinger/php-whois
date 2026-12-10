@@ -148,7 +148,7 @@ class GroupSelector
     public function mapAsciiServer()
     {
         foreach ($this->items as &$item) {
-            $raw = is_string($item) ? trim($item, '.') : '';
+            $raw = is_string($item) ? trim(self::removeBracketedSuffixes($item), '.') : '';
             $item = DomainHelper::filterAscii(DomainHelper::toAscii($raw));
             if ($item && !preg_match('~^([-\pL\d]+\.)+[-\pL\d]+$~ui', $item)) {
                 if (!preg_match('~^[a-z\d]+-norid$~ui', $item)) {
@@ -187,5 +187,14 @@ class GroupSelector
         }
         $this->items = $states;
         return $this;
+    }
+
+    /**
+     * @param string $value
+     * @return string
+     */
+    private static function removeBracketedSuffixes($value)
+    {
+        return preg_replace('~\s+([\[(][^\])]*[\])]\s*)+$~u', '', trim($value));
     }
 }

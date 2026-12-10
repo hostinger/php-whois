@@ -779,6 +779,7 @@ class TldParsingTest extends TestCase
             // .PL
             [ "free.pl", ".pl/free.txt", null ],
             [ "google.pl", ".pl/google.pl.txt", ".pl/google.pl.json" ],
+            [ "example.pl", ".pl/example.pl.txt", ".pl/example.pl.json" ],
 
             // .PLUS
             [ "free.plus", ".plus/free.txt", null ],
