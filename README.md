@@ -231,16 +231,12 @@ $whois = Factory::get()->createWhois($loader);
 ```
 
 
-## Develompment
-Supported php versions are configured in `docker-compose.yml`
+## Development
 
-Common use cases:
-1. Set up & run all tests: `docker compose up --build`
-2. Run tests under specific php version: `docker compose up php-8.2_intl --build`
-3. Run scripts: `docker compose run php-8.2_intl bin/php-whois info google.com`
-
-Also see **TESTS.md**
-
+1. Install dependencies: `docker compose run --rm php composer install`
+2. Run all tests: `docker compose run --rm php composer test`
+3. Run some tests: `docker compose run --rm php composer test -- --filter=TldParsingTest`
+4. Run the script: `docker compose run --rm php php bin/php-whois info google.com`
 
 ## Contributing
 

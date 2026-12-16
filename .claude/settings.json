@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(docker compose run --rm php composer install)",
+      "Bash(docker compose run --rm php composer test)",
+      "Bash(docker compose run --rm php composer test *)"
+    ],
+    "deny": [
+      "Edit(/vendor/**)"
+    ]
+  }
+}
