@@ -128,6 +128,8 @@ class TldParsingTest extends TestCase
             self::sort($info->nameServers),
             "Name servers mismatch ($srcTextFilename)"
         );
+        $this->assertTrue(array_is_list($info->nameServers), "Name servers are not a list ($srcTextFilename)");
+        $this->assertTrue(array_is_list($info->states), "States are not a list ($srcTextFilename)");
         $this->assertEquals(
             self::parseExpectedDate($expected["creationDate"]),
             $info->creationDate,
