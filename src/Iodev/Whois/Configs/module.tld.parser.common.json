@@ -20,6 +20,11 @@
       "~^(ns\\s+2|secondary\\s+server(\\s+hostname)?|ns_name_02)$~ui",
       "~^(ns\\s+3|third\\s+server(\\s+hostname)?|ns_name_03)$~ui",
       "~^(ns\\s+4|fourth\\s+server(\\s+hostname)?|ns_name_04)$~ui"
+    ],
+    [
+      "~^primary\\s+dns$~ui",
+      "~^secondary\\s+dns$~ui",
+      "~^tertiary\\s+dns$~ui"
     ]
   ],
   "dnssecKeys": [
@@ -30,7 +35,8 @@
     "~^domain\\s+(created|registered)$~ui",
     "~^(record\\s+)?created|registered(\\s+(on|date))?$~ui",
     "~^registration|activation(\\s+time)?$~ui",
-    "~^(Fecha\\s+de\\s+registro|Relevant\\s+dates)$~ui"
+    "~^(Fecha\\s+de\\s+registro|Relevant\\s+dates)$~ui",
+    "~^activation\\s+date$~ui"
   ],
   "expirationDateKeys": [
     "~^(domain|registry|registrar|registrar\\s+registration)?\\s*(expiration|expires|expiry|exp)[-\\s]*(date|time|on)$~ui",

@@ -1,0 +1,10 @@
+Domain Name: google.com.bd
+Registrant's Name: Google LLC.
+Email: registrant@example.com
+Activation Date: 18/10/2003
+Expiry Date: 16/10/2027
+Primary DNS: ns2.google.com
+Secondary DNS: ns3.google.com
+Tertiary DNS: ns4.google.com
+Status: success
+-- End of WHOIS Record --
