@@ -103,6 +103,7 @@
   {"zone": ".bbva", "host": "whois.nic.bbva"},
   {"zone": ".bcg", "host": "whois.nic.bcg"},
   {"zone": ".bcn", "host": "whois.nic.bcn"},
+  {"zone": ".bd", "host": "whois.btcl.net.bd", "parserType": "commonFlat", "parserOptions": {"inversedDateMMDD": true, "ignoredLinePatterns": ["~^Status:\\s*success\\s*$~ui"], "errorResponsePatterns": ["~^Error:~mui"]} },
   {"zone": ".be", "host": "whois.dns.be"},
   {"zone": ".beats", "host": "whois.afilias-srs.net"},
   {"zone": ".beauty", "host": "whois.nic.beauty"},

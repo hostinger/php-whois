@@ -7,6 +7,7 @@ namespace Iodev\Whois\Modules\Tld;
 use InvalidArgumentException;
 use Iodev\Whois\Exceptions\ConnectionException;
 use Iodev\Whois\Exceptions\ServerMismatchException;
+use Iodev\Whois\Exceptions\WhoisException;
 use Iodev\Whois\Helpers\DomainHelper;
 use Iodev\Whois\Loaders\FakeSocketLoader;
 use Iodev\Whois\Whois;
@@ -63,6 +64,13 @@ class TldParsingTest extends TestCase
             $datestr = preg_replace('~^%Y(-\d\d-\d\dT\d\d:\d\d)$~', date('Y').'\1', $datestr);
         }
         return strtotime($datestr);
+    }
+
+    public function testErrorResponseIsNotReadAsFreeDomain(): void
+    {
+        $this->expectException(WhoisException::class);
+
+        self::whoisFrom('.bd/error.txt')->isDomainAvailable('free-domain-example-58213.com.bd');
     }
 
     /**
@@ -258,6 +266,9 @@ class TldParsingTest extends TestCase
             // .BAND
             [ "free.band", ".band/free.txt", null ],
             [ "nic.band", ".band/nic.band.txt", ".band/nic.band.json" ],
+
+            // .BD
+            [ "google.com.bd", ".bd/google.com.bd.txt", ".bd/google.com.bd.json" ],
 
             // .BE
             [ "free.be", ".be/free.txt", null ],

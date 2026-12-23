@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Iodev\Whois\Modules\Tld\Parsers;
 
+use Iodev\Whois\Exceptions\WhoisException;
 use Iodev\Whois\Helpers\DomainHelper;
 use Iodev\Whois\Helpers\GroupFilter;
 use Iodev\Whois\Helpers\ParserHelper;
@@ -86,9 +87,12 @@ class CommonParser extends TldParser
     /**
      * @param TldResponse $response
      * @return TldInfo
+     * @throws WhoisException
      */
     public function parseResponse(TldResponse $response)
     {
+        $this->validateIsNotErrorResponse($response);
+
         $rootFilter = $this->filterFrom($response);
         $sel = $rootFilter->toSelector();
         $data = [
@@ -158,6 +162,21 @@ class CommonParser extends TldParser
             'rootFilter' => $rootFilter,
         ]);
         return $info->isValuable($this->notRegisteredStatesDict) ? $info : null;
+    }
+
+    /**
+     * Some registries (e.g. BTCL) answer with an error that must not be read as a free domain.
+     *
+     * @param TldResponse $response
+     * @throws WhoisException
+     */
+    protected function validateIsNotErrorResponse(TldResponse $response): void
+    {
+        foreach ($this->getOption('errorResponsePatterns', []) as $pattern) {
+            if (preg_match($pattern, (string) $response->text)) {
+                throw new WhoisException("WHOIS server '{$response->host}' answered with an error");
+            }
+        }
     }
 
     /**
